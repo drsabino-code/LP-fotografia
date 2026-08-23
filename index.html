@@ -428,7 +428,7 @@
       gap: var(--depo-gap);
       width: max-content;
       will-change: transform;
-      animation: depo-marquee 26s linear infinite;
+      animation: depo-marquee 55s linear infinite;
     }
     .depo-carousel-outer:hover .depo-carousel-track {
       animation-play-state: paused;
@@ -469,7 +469,7 @@
 
     @keyframes depo-marquee {
       from { transform: translateX(0); }
-      to { transform: translateX(calc(-50% - (var(--depo-gap) / 2))); }
+      to { transform: translateX(calc(-25% - (var(--depo-gap) / 4))); }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -797,7 +797,7 @@
     <!-- Carrossel automático de depoimentos -->
     <div class="depo-carousel-outer" style="margin-top: var(--kit-gap-xl);">
       <div class="depo-carousel-track">
-        <!-- Itens originais -->
+        <!-- Itens originais + 3 repetições, para nunca faltar imagem em telas largas -->
         <div class="depo-carousel-item">
           <img src="assets/img/depoimento(1).png" alt="Depoimento de aluna" loading="lazy">
         </div>
@@ -813,7 +813,36 @@
         <div class="depo-carousel-item">
           <img src="assets/img/depoimento(5).png" alt="Depoimento de aluna" loading="lazy">
         </div>
-        <!-- Duplicados para loop contínuo -->
+        <div class="depo-carousel-item">
+          <img src="assets/img/depoimento(1).png" alt="Depoimento de aluna" loading="lazy">
+        </div>
+        <div class="depo-carousel-item">
+          <img src="assets/img/depoimento(2).png" alt="Depoimento de aluna" loading="lazy">
+        </div>
+        <div class="depo-carousel-item">
+          <img src="assets/img/depoimento(3).png" alt="Depoimento de aluna" loading="lazy">
+        </div>
+        <div class="depo-carousel-item">
+          <img src="assets/img/depoimento(4).png" alt="Depoimento de aluna" loading="lazy">
+        </div>
+        <div class="depo-carousel-item">
+          <img src="assets/img/depoimento(5).png" alt="Depoimento de aluna" loading="lazy">
+        </div>
+        <div class="depo-carousel-item">
+          <img src="assets/img/depoimento(1).png" alt="Depoimento de aluna" loading="lazy">
+        </div>
+        <div class="depo-carousel-item">
+          <img src="assets/img/depoimento(2).png" alt="Depoimento de aluna" loading="lazy">
+        </div>
+        <div class="depo-carousel-item">
+          <img src="assets/img/depoimento(3).png" alt="Depoimento de aluna" loading="lazy">
+        </div>
+        <div class="depo-carousel-item">
+          <img src="assets/img/depoimento(4).png" alt="Depoimento de aluna" loading="lazy">
+        </div>
+        <div class="depo-carousel-item">
+          <img src="assets/img/depoimento(5).png" alt="Depoimento de aluna" loading="lazy">
+        </div>
         <div class="depo-carousel-item">
           <img src="assets/img/depoimento(1).png" alt="Depoimento de aluna" loading="lazy">
         </div>
