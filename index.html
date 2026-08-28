@@ -478,6 +478,25 @@
       }
     }
 
+    /* Galeria Antes e Depois */
+    .antes-depois-card {
+      border-radius: var(--kit-radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--kit-border-subtle);
+      background: #0f0f0f;
+      box-shadow: 0 12px 26px rgba(0,0,0,0.32);
+      transition: all 0.3s ease;
+    }
+    .antes-depois-card:hover {
+      border-color: var(--kit-primary);
+      transform: translateY(-4px);
+    }
+    .antes-depois-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
     /* Comparison table */
     .compare-table {
       width: 100%;
@@ -916,6 +935,39 @@
         </div>
       <div style="margin-top: var(--kit-gap-xl); text-align: center;" data-anim="scroll-eb">
         <a href="#oferta" class="kit-btn-primary">QUERO ESSE RESULTADO NO MEU FEED</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       SEÇÃO 5B — GALERIA ANTES E DEPOIS (documentação dos casos)
+       ════════════════════════════════════════ -->
+  <section class="kit-section kit-section--dark">
+    <div class="kit-container">
+
+      <h2 class="kit-h2 kit-heading-sliced kit-text-center" data-anim="scroll-eb">
+        Veja a <span class="kit-caixa-destaque"><span class="kit-texto-gradiente">transformação</span></span> na documentação dos casos
+      </h2>
+
+      <p class="kit-body kit-text-center" data-anim="scroll-eb" style="margin-top: var(--kit-gap-md); color: var(--kit-text-muted); max-width: 560px; margin-left: auto; margin-right: auto;">
+        Mesma pessoa, mesmo rosto. A diferença é só o método de registro aplicado.
+      </p>
+
+      <div class="kit-grid kit-grid--3" data-anim-stagger="100" style="margin-top: var(--kit-gap-xl); gap: clamp(16px, 3vw, 24px);">
+
+        <div class="antes-depois-card" data-anim="scroll-eb">
+          <img src="assets/img/antes-depois-1.jpg" alt="Antes e depois da qualidade de documentação do caso" loading="lazy">
+        </div>
+
+        <div class="antes-depois-card" data-anim="scroll-eb" data-anim-delay="100">
+          <img src="assets/img/antes-depois-2.jpg" alt="Antes e depois da qualidade de documentação do caso" loading="lazy">
+        </div>
+
+        <div class="antes-depois-card" data-anim="scroll-eb" data-anim-delay="200">
+          <img src="assets/img/antes-depois-3.jpg" alt="Antes e depois da qualidade de documentação do caso" loading="lazy">
+        </div>
+
       </div>
 
     </div>
